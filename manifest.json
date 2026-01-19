@@ -1,0 +1,13 @@
+{
+  "name": "BPA Label",
+  "version": "v1.0.1",
+  "description": "Display customizable property labels on selected 3D elements",
+  "author": "Your Name",
+  "extensions": [
+    {
+      "type": "panel",
+      "url": "https://buildingpointaustralia.github.io/Trimble-Connect/index.html",
+      "icon": "https://buildingpointaustralia.github.io/Trimble-Connect/icon.svg"
+    }
+  ]
+}
